@@ -1,8 +1,10 @@
-# Modisco_Annotation
+# TF-MoDISco annotation and visualization
 
-Scripts for mapping and analyzing seqlets from [TF-MoDISco-lite](https://github.com/jmschrei/tfmodisco-lite).
+**Which DNA segments make it into a model’s motif summary?** These Python tools map short, high-scoring DNA segments (seqlets) from [TF-MoDISco-lite](https://github.com/jmschrei/tfmodisco-lite) back to the genome and track which ones survive clustering.
 
-The scripts map clustered seqlets back to genome coordinates, compare sequence and attribution within patterns and subpatterns, count how many seqlets are retained at each stage, and export motif reports as PDF or self-contained HTML.
+In one run, **62,767 of 478,887 candidates (13%)** were assigned to 53 final patterns. A limit on how many segments could enter clustering accounted for most of the loss. That matters when interpreting which motifs appear in the final report.
+
+[Explore the cluster plots](#visualizing-the-clusters) · [See the counts at each stage](#the-complete-seqlet-funnel) · [Analyze motif spacing with motifdist](https://github.com/wgzeng-maker/motifdist)
 
 ## Start here
 
@@ -14,8 +16,6 @@ The scripts map clustered seqlets back to genome coordinates, compare sequence a
 | Create a standalone motif report | [upgrade_modisco_report.py](upgrade_modisco_report.py) |
 | Run tests | [tests/](tests/) |
 
-For example plots, see [Visualizing the clusters](#visualizing-the-clusters).
-For interpretation, see [seqlet retention limits](#limitation-most-identified-seqlets-never-enter-clustering).
 Replace the example filenames below with the corresponding files from your MoDISco run.
 
 ## Status and setup
